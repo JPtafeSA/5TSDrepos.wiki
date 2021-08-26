@@ -1,7 +1,7 @@
 Welcome to the 5TSDrepos wiki!
-Group 1	
-Ngoc Quynh Anh Nguyen
-Kayla Reynolds-Davis	
+Group 1	-
+Ngoc Quynh Anh Nguyen,
+Kayla Reynolds-Davis,
 Joshua Pang
 
 Project
