@@ -15,7 +15,7 @@ TimePicker x:Name="_StartTime" Header="Start Time"
 TimePicker x:Name="_EndTime" Header="End Time" 
 
 
-**SQLite Database Columns**
+### **SQLite Database Columns**
 public int AppointmentID [PrimaryKey, AutoIncrement] 
 public string EventName = [Unique]
 public string Location = [NotNull]
@@ -23,7 +23,8 @@ public string EventDate = [NotNull]
 public string StartTime = [NotNull]
 public string EndTime = [NotNull]
 
-**Create New Records using the Add Appointment Button **
+### **Create New Records using the Add Appointment Button **
+
 Process
 All Fields need to be Filled in before 
 press the Add Appointment Button 
