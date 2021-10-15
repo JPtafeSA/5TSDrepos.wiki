@@ -1,1 +1,0 @@
-TextBox x:Name="_contactID" PlaceholderText="Contact ID" TextBox x:Name="_firstname" PlaceholderText="First Name" TextBox x:Name="_lastname" PlaceholderText="Last Name" TextBox x:Name="_companyname" PlaceholderText="Company Name" TextBox x:Name="_mobilephone" PlaceholderText="Mobile Phone"
